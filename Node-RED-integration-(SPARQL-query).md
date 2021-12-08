@@ -14,7 +14,7 @@ Activities:
 
 Current implementation uses following simple SPARQL query:
 
-´´´
+```
 PREFIX td: <https://www.w3.org/2019/wot/td#>
 PREFIX dc: <http://purl.org/dc/terms/>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
@@ -26,7 +26,7 @@ WHERE {
     FILTER(contains(?desc, "${query}")).
 }
 LIMIT 100
-´´´
+```
 
 (${query} = input from Node-RED search UI)
 
